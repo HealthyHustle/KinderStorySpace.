@@ -1,0 +1,59 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.accountStatus == 'active';
+    }
+
+    // Profil pengguna: email & data pribadi hanya dapat dibaca oleh pemilik akun atau admin.
+    // Pengguna biasa TIDAK BOLEH mengubah field `role` atau `accountStatus` saat register/update.
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isOwner(userId)
+        && request.resource.data.role == 'user'
+        && request.resource.data.accountStatus == 'active'
+        && request.resource.data.userStatus in ['Mahasiswa', 'Guru', 'Dosen', 'Orang Tua'];
+      allow update: if (isOwner(userId)
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.accountStatus == resource.data.accountStatus)
+        || isAdmin();
+      allow delete: if isAdmin();
+
+      match /readingHistory/{storyId} {
+        allow read, write: if isOwner(userId) || isAdmin();
+      }
+
+      match /moduleProgress/{moduleId} {
+        allow read, write: if isOwner(userId) || isAdmin();
+      }
+
+      match /activityLogs/{logId} {
+        allow read, write: if isOwner(userId) || isAdmin();
+      }
+    }
+
+    // Buku Cerita: dapat dibaca pengguna terautentikasi; hanya admin yang bisa menulis.
+    match /stories/{storyId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Modul PGPAUD: dapat dibaca pengguna terautentikasi; hanya admin yang bisa menulis.
+    match /modules/{moduleId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+  }
+}

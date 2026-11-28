@@ -16,6 +16,14 @@
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      // GitHub Pages root fallback: if served from repository root without Vite, redirect to docs/
+      if (window.location.hostname.includes('github.io') && !window.location.pathname.includes('/docs')) {
+        var p = window.location.pathname;
+        if (!p.endsWith('/')) p += '/';
+        window.location.replace(p + 'docs/' + window.location.hash);
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

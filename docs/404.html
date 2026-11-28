@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kinder Story Space</title>
+    <script>
+      // Single Page Application redirect for GitHub Pages
+      (function() {
+        var path = window.location.pathname;
+        var segments = path.split('/').filter(Boolean);
+        // If hosted on https://username.github.io/repo-name/
+        // repo-name is the first segment
+        var repoName = segments.length > 0 ? segments[0] : '';
+        var remainingPath = segments.slice(1).join('/');
+        var targetHash = remainingPath ? '#/' + remainingPath : '#/';
+        
+        // Redirect to base with hash route
+        var base = window.location.origin + (repoName ? '/' + repoName + '/' : '/');
+        window.location.replace(base + targetHash + window.location.search);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Memuat Kinder Story Space...</p>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi Kura-Kura dan Kelinci di padang bunga">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ED8F5"/>
+      <stop offset="70%" stop-color="#DCF5FF"/>
+      <stop offset="100%" stop-color="#FFF7DD"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A8EB8B"/>
+      <stop offset="100%" stop-color="#5AC66B"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE4A8"/>
+      <stop offset="100%" stop-color="#F2C679"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky2)"/>
+  <circle cx="120" cy="95" r="48" fill="#FFD66B"/>
+  <circle cx="120" cy="95" r="70" fill="#FFD66B" opacity="0.25"/>
+  <g fill="#FFFFFF" opacity="0.92">
+    <ellipse cx="320" cy="88" rx="54" ry="24"/>
+    <ellipse cx="362" cy="82" rx="40" ry="26"/>
+    <ellipse cx="620" cy="100" rx="58" ry="24"/>
+    <ellipse cx="660" cy="95" rx="38" ry="22"/>
+  </g>
+  <!-- Rolling hills -->
+  <path d="M0 350 Q210 250 450 325 T800 300 L800 600 L0 600 Z" fill="#8AE082"/>
+  <path d="M0 400 Q260 330 560 390 T800 375 L800 600 L0 600 Z" fill="url(#meadow)"/>
+  <!-- Winding race path -->
+  <path d="M40 600 Q240 500 410 475 T760 405 L800 475 Q520 535 280 600 Z" fill="url(#path)"/>
+  <!-- Finish ribbon -->
+  <g transform="translate(650,315)">
+    <rect x="0" y="0" width="12" height="115" rx="6" fill="#A56A43"/>
+    <rect x="85" y="15" width="12" height="115" rx="6" fill="#A56A43"/>
+    <path d="M10 38 Q48 56 88 48" fill="none" stroke="#FF6B9D" stroke-width="14" stroke-linecap="round"/>
+    <polygon points="6,0 44,12 6,24" fill="#FFD66B"/>
+    <polygon points="91,15 129,27 91,39" fill="#8ED8F5"/>
+  </g>
+  <!-- Shady tree & napping rabbit -->
+  <g transform="translate(135,160)">
+    <rect x="52" y="120" width="32" height="115" rx="14" fill="#A66B46"/>
+    <circle cx="68" cy="95" r="78" fill="#51C46B"/>
+    <circle cx="15" cy="115" r="52" fill="#6BD67E"/>
+    <circle cx="122" cy="112" r="54" fill="#5ECC74"/>
+    <!-- Sleeping White Rabbit -->
+    <g transform="translate(92,195)">
+      <ellipse cx="42" cy="36" rx="34" ry="22" fill="#FFFFFF"/>
+      <circle cx="14" cy="34" r="11" fill="#FFFFFF"/>
+      <circle cx="72" cy="24" r="20" fill="#FFFFFF"/>
+      <ellipse cx="64" cy="4" rx="7" ry="20" fill="#FFFFFF" transform="rotate(-20 64 4)"/>
+      <ellipse cx="64" cy="5" rx="3.5" ry="12" fill="#F5A7CE" transform="rotate(-20 64 5)"/>
+      <ellipse cx="78" cy="2" rx="7" ry="19" fill="#FFFFFF" transform="rotate(14 78 2)"/>
+      <ellipse cx="78" cy="3" rx="3.5" ry="11" fill="#F5A7CE" transform="rotate(14 78 3)"/>
+      <path d="M68 23 Q74 27 80 23" fill="none" stroke="#20233A" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="88" cy="26" r="3.5" fill="#F5A7CE"/>
+      <text x="86" y="4" font-family="Fredoka, sans-serif" font-size="18" font-weight="700" fill="#7089B8">zZ</text>
+    </g>
+  </g>
+  <!-- Determined Cute Tortoise walking forward -->
+  <g transform="translate(360,400)">
+    <ellipse cx="82" cy="98" rx="68" ry="16" fill="#2A7A3E" opacity="0.22"/>
+    <!-- Legs -->
+    <ellipse cx="45" cy="86" rx="16" ry="12" fill="#7AD47E"/>
+    <ellipse cx="110" cy="88" rx="16" ry="12" fill="#7AD47E"/>
+    <!-- Shell -->
+    <path d="M22 76 C22 18 132 18 132 76 Z" fill="#4EA85B"/>
+    <path d="M36 74 C36 32 118 32 118 74 Z" fill="#63C270"/>
+    <polygon points="77,32 95,48 88,68 66,68 59,48" fill="#439650"/>
+    <rect x="18" y="68" width="118" height="14" rx="7" fill="#FFD66B"/>
+    <!-- Head -->
+    <ellipse cx="152" cy="56" rx="26" ry="22" fill="#7AD47E"/>
+    <circle cx="160" cy="50" r="6" fill="#20233A"/>
+    <circle cx="162" cy="48" r="2" fill="#FFFFFF"/>
+    <ellipse cx="164" cy="60" rx="6" ry="3.5" fill="#F5A7CE" opacity="0.75"/>
+    <path d="M156 66 Q166 72 174 64" fill="none" stroke="#20542B" stroke-width="3" stroke-linecap="round"/>
+    <!-- Cute headband -->
+    <path d="M132 42 Q152 34 174 44" fill="none" stroke="#FF7BA9" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Meadow flowers -->
+  <g>
+    <circle cx="115" cy="505" r="10" fill="#FFFFFF"/><circle cx="115" cy="505" r="5" fill="#FFD66B"/>
+    <circle cx="235" cy="545" r="11" fill="#F5A7CE"/><circle cx="235" cy="545" r="5" fill="#FFF7A8"/>
+    <circle cx="575" cy="535" r="10" fill="#FFFFFF"/><circle cx="575" cy="535" r="5" fill="#FFD66B"/>
+    <circle cx="715" cy="545" r="11" fill="#C9B9F5"/><circle cx="715" cy="545" r="5" fill="#FFD66B"/>
+  </g>
+</svg>

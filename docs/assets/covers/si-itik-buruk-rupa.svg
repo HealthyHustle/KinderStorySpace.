@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi Si Itik Buruk Rupa di kolam teratai">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9BDDF8"/>
+      <stop offset="65%" stop-color="#EAF8FF"/>
+      <stop offset="100%" stop-color="#FFE7F3"/>
+    </linearGradient>
+    <linearGradient id="pond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7FD5F5"/>
+      <stop offset="100%" stop-color="#4AAEE0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky4)"/>
+  <circle cx="655" cy="110" r="46" fill="#FFE17D"/>
+  <!-- Soft bushes -->
+  <path d="M0 320 Q160 250 360 305 T800 285 L800 375 L0 375 Z" fill="#9EE29B"/>
+  <!-- Sparkling Lotus Pond -->
+  <rect x="0" y="325" width="800" height="275" fill="url(#pond)"/>
+  <ellipse cx="410" cy="480" rx="220" ry="62" fill="#B8ECFF" opacity="0.45"/>
+  <!-- Lily pads & Pink Lotus Flowers -->
+  <g>
+    <ellipse cx="145" cy="465" rx="68" ry="22" fill="#5BC679"/>
+    <path d="M120 456 Q145 415 170 456 Z" fill="#F5A7CE"/>
+    <path d="M132 456 Q145 426 158 456 Z" fill="#FFCCE5"/>
+    <ellipse cx="660" cy="485" rx="74" ry="24" fill="#5BC679"/>
+    <path d="M635 476 Q660 434 685 476 Z" fill="#F5A7CE"/>
+    <path d="M647 476 Q660 444 673 476 Z" fill="#FFCCE5"/>
+  </g>
+  <!-- Graceful White Swan Reflection in the water -->
+  <g transform="translate(300,455)" opacity="0.72">
+    <ellipse cx="105" cy="42" rx="82" ry="24" fill="#FFFFFF"/>
+    <path d="M148 40 C176 72 195 95 162 102 C142 106 140 86 154 78" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+    <path d="M55 40 Q105 72 155 40" fill="#E8F8FF"/>
+  </g>
+  <!-- Cute Fluffy Grey Duckling on Pond Surface -->
+  <g transform="translate(295,280)">
+    <!-- Soft body -->
+    <ellipse cx="95" cy="110" rx="72" ry="44" fill="#C6D1DE"/>
+    <ellipse cx="82" cy="108" rx="44" ry="24" fill="#DDE6F0"/>
+    <!-- Cute fluffy head -->
+    <circle cx="152" cy="68" r="36" fill="#C6D1DE"/>
+    <path d="M145 32 Q152 16 162 32" fill="#C6D1DE"/>
+    <!-- Big sparkling eyes -->
+    <circle cx="164" cy="62" r="8" fill="#20233A"/>
+    <circle cx="167" cy="59" r="3" fill="#FFFFFF"/>
+    <ellipse cx="160" cy="76" rx="8" ry="5" fill="#F5A7CE" opacity="0.7"/>
+    <!-- Orange beak -->
+    <ellipse cx="192" cy="74" rx="18" ry="9" fill="#FFB347"/>
+    <!-- Sparkles of confidence -->
+    <text x="215" y="45" font-size="34" fill="#FFD66B">✦</text>
+    <text x="50" y="42" font-size="28" fill="#FFFFFF">✦</text>
+    <text x="242" y="88" font-size="24" fill="#F5A7CE">✦</text>
+  </g>
+  <!-- Friendly Butterflies -->
+  <g transform="translate(185,180)">
+    <ellipse cx="-12" cy="-8" rx="14" ry="10" fill="#FFD66B"/>
+    <ellipse cx="12" cy="-8" rx="14" ry="10" fill="#FFD66B"/>
+    <ellipse cx="-10" cy="8" rx="10" ry="8" fill="#F5A7CE"/>
+    <ellipse cx="10" cy="8" rx="10" ry="8" fill="#F5A7CE"/>
+    <rect x="-2" y="-12" width="4" height="24" rx="2" fill="#4A3E5C"/>
+  </g>
+  <g transform="translate(615,215)">
+    <ellipse cx="-12" cy="-8" rx="14" ry="10" fill="#C9B9F5"/>
+    <ellipse cx="12" cy="-8" rx="14" ry="10" fill="#C9B9F5"/>
+    <ellipse cx="-10" cy="8" rx="10" ry="8" fill="#8ED8F5"/>
+    <ellipse cx="10" cy="8" rx="10" ry="8" fill="#8ED8F5"/>
+    <rect x="-2" y="-12" width="4" height="24" rx="2" fill="#4A3E5C"/>
+  </g>
+</svg>

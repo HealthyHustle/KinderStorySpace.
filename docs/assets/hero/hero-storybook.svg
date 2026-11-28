@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-label="Ilustrasi 3D Buku Cerita Terbuka Kinder Story Space">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFF7D4"/>
+      <stop offset="55%" stop-color="#D9F3FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#EAF8FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bookCover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#68C8F2"/>
+      <stop offset="100%" stop-color="#48A6DE"/>
+    </linearGradient>
+    <linearGradient id="pageLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF7FF"/>
+    </linearGradient>
+    <linearGradient id="pageRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EDF7FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="spherePink" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFD4EA"/>
+      <stop offset="100%" stop-color="#F595C6"/>
+    </radialGradient>
+    <radialGradient id="sphereYellow" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="100%" stop-color="#FFC847"/>
+    </radialGradient>
+    <radialGradient id="spherePurple" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#EAE2FF"/>
+      <stop offset="100%" stop-color="#B59FF0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#569BC7" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <circle cx="400" cy="280" r="270" fill="url(#glow)"/>
+  <!-- Floating 3D pastel ring & spheres -->
+  <circle cx="135" cy="140" r="34" fill="none" stroke="#C9B9F5" stroke-width="16" opacity="0.9"/>
+  <circle cx="675" cy="145" r="28" fill="url(#spherePink)"/>
+  <circle cx="115" cy="395" r="22" fill="url(#sphereYellow)"/>
+  <circle cx="685" cy="370" r="32" fill="url(#spherePurple)"/>
+  <!-- Fluffy clouds -->
+  <g fill="#FFFFFF" filter="url(#softShadow)">
+    <ellipse cx="220" cy="135" rx="64" ry="28"/>
+    <ellipse cx="262" cy="122" rx="44" ry="30"/>
+    <ellipse cx="565" cy="130" rx="58" ry="25"/>
+    <ellipse cx="602" cy="118" rx="40" ry="26"/>
+  </g>
+  <!-- Magical pastel rainbow rising from book -->
+  <g fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M225 320 A175 175 0 0 1 575 320" stroke="#F5A7CE" stroke-width="16"/>
+    <path d="M245 320 A155 155 0 0 1 555 320" stroke="#FFD66B" stroke-width="16"/>
+    <path d="M265 320 A135 135 0 0 1 535 320" stroke="#8ED8F5" stroke-width="16"/>
+    <path d="M285 320 A115 115 0 0 1 515 320" stroke="#C9B9F5" stroke-width="16"/>
+  </g>
+  <!-- Two joyful children reading above the open book -->
+  <g transform="translate(275,185)">
+    <!-- Child Left -->
+    <circle cx="68" cy="54" r="32" fill="#F5C3A2"/>
+    <path d="M36 48 C36 14 100 14 100 48 Z" fill="#4A3224"/>
+    <circle cx="58" cy="54" r="4.5" fill="#20233A"/>
+    <circle cx="78" cy="54" r="4.5" fill="#20233A"/>
+    <ellipse cx="52" cy="64" rx="6" ry="3.5" fill="#F5A7CE" opacity="0.7"/>
+    <ellipse cx="84" cy="64" rx="6" ry="3.5" fill="#F5A7CE" opacity="0.7"/>
+    <path d="M60 66 Q68 74 76 66" fill="none" stroke="#8A4834" stroke-width="3" stroke-linecap="round"/>
+    <rect x="42" y="88" width="52" height="58" rx="22" fill="#FFD66B"/>
+    <!-- Child Right -->
+    <circle cx="182" cy="54" r="32" fill="#F7CEB3"/>
+    <path d="M150 48 C150 14 214 14 214 48 Z" fill="#3B2922"/>
+    <circle cx="144" cy="52" r="12" fill="#3B2922"/>
+    <circle cx="220" cy="52" r="12" fill="#3B2922"/>
+    <circle cx="172" cy="54" r="4.5" fill="#20233A"/>
+    <circle cx="192" cy="54" r="4.5" fill="#20233A"/>
+    <ellipse cx="166" cy="64" rx="6" ry="3.5" fill="#F5A7CE" opacity="0.7"/>
+    <ellipse cx="198" cy="64" rx="6" ry="3.5" fill="#F5A7CE" opacity="0.7"/>
+    <path d="M174 66 Q182 74 190 66" fill="none" stroke="#8A4834" stroke-width="3" stroke-linecap="round"/>
+    <rect x="156" y="88" width="52" height="58" rx="22" fill="#F5A7CE"/>
+  </g>
+  <!-- 3D Open Storybook -->
+  <g filter="url(#softShadow)" transform="translate(130,300)">
+    <!-- Outer cover -->
+    <path d="M22 40 L260 62 Q270 64 280 62 L518 40 Q536 38 536 56 L536 172 Q536 186 520 190 L282 214 Q270 216 258 214 L20 190 Q4 186 4 172 L4 56 Q4 38 22 40 Z" fill="url(#bookCover)"/>
+    <!-- Left page -->
+    <path d="M28 24 Q148 8 270 50 L270 196 Q148 164 28 176 Z" fill="url(#pageLeft)" stroke="#CFE9FA" stroke-width="2"/>
+    <!-- Right page -->
+    <path d="M512 24 Q392 8 270 50 L270 196 Q392 164 512 176 Z" fill="url(#pageRight)" stroke="#CFE9FA" stroke-width="2"/>
+    <!-- Decorative story lines & mini illustrations on pages -->
+    <rect x="65" y="58" width="150" height="54" rx="14" fill="#EAF8FF"/>
+    <circle cx="105" cy="84" r="15" fill="#FFD66B"/>
+    <path d="M126 102 L152 72 L176 96 L192 80 L205 102 Z" fill="#7AD88A"/>
+    <rect x="68" y="128" width="142" height="10" rx="5" fill="#C4E6FA"/>
+    <rect x="68" y="146" width="110" height="10" rx="5" fill="#DCEFF9"/>
+    <rect x="322" y="60" width="148" height="12" rx="6" fill="#F5A7CE"/>
+    <rect x="322" y="84" width="132" height="10" rx="5" fill="#C4E6FA"/>
+    <rect x="322" y="104" width="145" height="10" rx="5" fill="#C4E6FA"/>
+    <rect x="322" y="124" width="118" height="10" rx="5" fill="#C9B9F5"/>
+    <circle cx="436" cy="144" r="16" fill="#FFD66B"/>
+  </g>
+  <!-- Sparkle stars -->
+  <text x="382" y="112" font-size="44" fill="#FFD66B">★</text>
+  <text x="175" y="255" font-size="30" fill="#FFD66B">✦</text>
+  <text x="615" y="255" font-size="32" fill="#F5A7CE">✦</text>
+</svg>

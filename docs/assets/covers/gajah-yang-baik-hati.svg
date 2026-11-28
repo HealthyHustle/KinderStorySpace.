@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustrasi Gajah yang Baik Hati menolong tupai dan kelinci">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ED8F5"/>
+      <stop offset="65%" stop-color="#E2F7FF"/>
+      <stop offset="100%" stop-color="#FFF5D6"/>
+    </linearGradient>
+    <linearGradient id="ele" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A8C7E8"/>
+      <stop offset="100%" stop-color="#7FA7D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky5)"/>
+  <circle cx="145" cy="95" r="48" fill="#FFD66B"/>
+  <path d="M0 355 Q200 265 440 330 T800 300 L800 600 L0 600 Z" fill="#8CE288"/>
+  <!-- Sparkling woodland stream -->
+  <path d="M475 335 Q430 465 555 600 L725 600 Q600 465 620 335 Z" fill="#63C7F2"/>
+  <line x1="535" y1="455" x2="590" y2="455" stroke="#D2F3FF" stroke-width="5" stroke-linecap="round"/>
+  <line x1="575" y1="535" x2="640" y2="535" stroke="#D2F3FF" stroke-width="5" stroke-linecap="round"/>
+  <!-- Gentle Baby Elephant -->
+  <g transform="translate(150,210)">
+    <!-- Legs -->
+    <rect x="65" y="210" width="44" height="82" rx="20" fill="#789FC9"/>
+    <rect x="132" y="216" width="44" height="78" rx="20" fill="#8AB2DC"/>
+    <rect x="200" y="210" width="44" height="82" rx="20" fill="#789FC9"/>
+    <!-- Body -->
+    <ellipse cx="155" cy="175" rx="112" ry="88" fill="url(#ele)"/>
+    <!-- Big Floppy Ear -->
+    <ellipse cx="205" cy="135" rx="64" ry="74" fill="#99BBE2"/>
+    <ellipse cx="205" cy="138" rx="44" ry="54" fill="#F5B8D7"/>
+    <!-- Head -->
+    <circle cx="275" cy="128" r="68" fill="url(#ele)"/>
+    <!-- Trunk acting as gentle bridge -->
+    <path d="M325 142 C385 150 435 175 495 160 C520 153 532 132 518 122" fill="none" stroke="url(#ele)" stroke-width="34" stroke-linecap="round"/>
+    <!-- Cute Eye & Smile -->
+    <circle cx="298" cy="112" r="9" fill="#20233A"/>
+    <circle cx="301" cy="109" r="3" fill="#FFFFFF"/>
+    <ellipse cx="298" cy="134" rx="12" ry="7" fill="#F5A7CE" opacity="0.72"/>
+    <path d="M292 146 Q306 156 320 144" fill="none" stroke="#3C587A" stroke-width="4" stroke-linecap="round"/>
+    <!-- Tiny Squirrel riding happily on trunk -->
+    <g transform="translate(390,82)">
+      <path d="M12 45 C-10 38 -10 8 15 10 C28 11 26 30 18 42 Z" fill="#E39652"/>
+      <ellipse cx="26" cy="46" rx="16" ry="14" fill="#F2AE6B"/>
+      <circle cx="36" cy="28" r="14" fill="#F2AE6B"/>
+      <circle cx="41" cy="25" r="3.5" fill="#20233A"/>
+      <circle cx="32" cy="14" r="5" fill="#E39652"/>
+    </g>
+    <!-- Little Rabbit waiting happily -->
+    <g transform="translate(465,68)">
+      <ellipse cx="24" cy="52" rx="16" ry="15" fill="#FFFFFF"/>
+      <circle cx="24" cy="30" r="14" fill="#FFFFFF"/>
+      <ellipse cx="18" cy="10" rx="5" ry="14" fill="#FFFFFF"/>
+      <ellipse cx="30" cy="10" rx="5" ry="14" fill="#FFFFFF"/>
+      <ellipse cx="18" cy="11" rx="2.5" ry="8" fill="#F5A7CE"/>
+      <ellipse cx="30" cy="11" rx="2.5" ry="8" fill="#F5A7CE"/>
+      <circle cx="20" cy="28" r="3" fill="#20233A"/>
+      <circle cx="29" cy="28" r="3" fill="#20233A"/>
+    </g>
+  </g>
+  <!-- Wildflowers -->
+  <circle cx="105" cy="515" r="12" fill="#FFD66B"/>
+  <circle cx="145" cy="535" r="10" fill="#F5A7CE"/>
+  <circle cx="720" cy="515" r="12" fill="#FFFFFF"/>
+  <circle cx="720" cy="515" r="6" fill="#FFD66B"/>
+</svg>

@@ -17,6 +17,7 @@ import {
 import { AppLayout } from '../components/AppLayout';
 import { NativeDialog } from '../components/NativeDialog';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import type { AdminStats, PGPAUDModule, Story, StoryCategory, UserProfile } from '../types';
 
 type AdminTab = 'overview' | 'stories' | 'modules' | 'users';
@@ -521,7 +522,7 @@ export const AdminDashboardPage: React.FC = () => {
               {stories.map((story) => (
                 <div key={story.id} className="rounded-2xl border-2 border-[#DCEFFF] bg-white p-4 flex flex-col gap-3">
                   <img
-                    src={story.coverImage}
+                    src={assetUrl(story.coverImage)}
                     alt={story.title}
                     className="w-full aspect-[4/3] rounded-xl object-cover bg-[#EAF8FF]"
                   />

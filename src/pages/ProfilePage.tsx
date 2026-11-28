@@ -17,6 +17,7 @@ import { AppLayout } from '../components/AppLayout';
 import { NativeDialog } from '../components/NativeDialog';
 import { useAuth } from '../context/AuthContext';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import type { ActivityLogItem, ReadingHistoryItem } from '../types';
 
 interface ModuleDashItem {
@@ -148,7 +149,7 @@ export const ProfilePage: React.FC = () => {
                   <img src={user.photoUrl} alt={user.fullName} className="w-full h-full object-cover" />
                 ) : (
                   <img
-                    src="/assets/items/bahagia.png"
+                    src={assetUrl('assets/items/bahagia.png')}
                     alt="Avatar default Kinder Story Space"
                     className="w-20 h-20 object-contain"
                   />
@@ -272,7 +273,7 @@ export const ProfilePage: React.FC = () => {
               <p className="text-sm text-[#56607E]">Memuat riwayat membaca...</p>
             ) : readingHistory.length === 0 ? (
               <div className="rounded-3xl bg-[#F4FBFF] border-2 border-dashed border-[#CBEBFF] p-8 text-center space-y-3">
-                <img src="/assets/items/pergi-lagi.png" alt="" className="w-16 h-16 mx-auto object-contain" />
+                <img src={assetUrl('assets/items/pergi-lagi.png')} alt="" className="w-16 h-16 mx-auto object-contain" />
                 <p className="text-sm font-semibold text-[#4D5876] m-0">
                   Belum ada buku cerita yang dibaca. Yuk mulai petualangan literasi pertama Anda!
                 </p>
@@ -437,7 +438,7 @@ export const ProfilePage: React.FC = () => {
               {photoUrl ? (
                 <img src={photoUrl} alt="Pratinjau foto profil" className="w-full h-full object-cover" />
               ) : (
-                <img src="/assets/items/bahagia.png" alt="Avatar default" className="w-16 h-16 object-contain" />
+                <img src={assetUrl('assets/items/bahagia.png')} alt="Avatar default" className="w-16 h-16 object-contain" />
               )}
             </div>
             <div className="space-y-1.5">

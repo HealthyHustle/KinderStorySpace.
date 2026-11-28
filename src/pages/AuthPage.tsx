@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { AlertCircle, CheckCircle2, Eye, EyeOff, KeyRound, ShieldCheck, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import { BrandLogo } from '../components/BrandLogo';
 import { FloatingDecorations } from '../components/FloatingDecorations';
 import type { UserStatus } from '../types';
@@ -211,7 +212,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ mode }) => {
 
           <div className="my-6 relative">
             <img
-              src="/assets/hero/hero-storybook.svg"
+              src={assetUrl('assets/hero/hero-storybook.svg')}
               alt="Ilustrasi anak membaca buku cerita terbuka Kinder Story Space"
               fetchPriority="high"
               className="w-full max-w-xs mx-auto rounded-3xl drop-shadow-md"

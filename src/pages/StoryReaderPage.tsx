@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { AppLayout } from '../components/AppLayout';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import { isSpeechSupported, speakStoryText, stopSpeaking } from '../utils/speech';
 import type { AIStorytellerResponse, Story, StoryChoice } from '../types';
 
@@ -303,7 +304,7 @@ export const StoryReaderPage: React.FC = () => {
                     : 'bg-[#FFF7DC] border-[#FFD66B] text-[#694A00] hover:bg-[#FFEAA3]'
                 }`}
               >
-                <img src="/assets/items/dengarkan.png" alt="" aria-hidden="true" className="w-5 h-5 object-contain" />
+                <img src={assetUrl('assets/items/dengarkan.png')} alt="" aria-hidden="true" className="w-5 h-5 object-contain" />
                 {isSpeaking ? (
                   <>
                     <Square className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
@@ -343,7 +344,7 @@ export const StoryReaderPage: React.FC = () => {
           <div className="lg:col-span-7 kss-shell p-5 sm:p-6 space-y-5">
             <div className="relative rounded-3xl overflow-hidden border-4 border-[#EAF8FF] bg-[#EAF8FF] shadow-md aspect-[4/3]">
               <img
-                src={activeImage}
+                src={assetUrl(activeImage)}
                 alt={lang === 'en' ? currentPage.titleEn : currentPage.titleId}
                 fetchPriority="high"
                 className="w-full h-full object-cover"
@@ -438,7 +439,7 @@ export const StoryReaderPage: React.FC = () => {
               <div className="rounded-3xl bg-[#FFFDF5] border-2 border-[#FCE3A2] p-4 space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
-                    <img src="/assets/items/gambar.png" alt="" className="w-8 h-8 object-contain" />
+                    <img src={assetUrl('assets/items/gambar.png')} alt="" className="w-8 h-8 object-contain" />
                     <h3 className="font-display text-base font-bold text-[#20233A] m-0">
                       Papan Gambar &amp; Pesan untuk Orang Tua
                     </h3>
@@ -493,7 +494,7 @@ export const StoryReaderPage: React.FC = () => {
 
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="inline-flex items-center gap-2 text-xs text-[#6B5728]">
-                    <img src="/assets/items/rekam.png" alt="" className="w-6 h-6 object-contain" />
+                    <img src={assetUrl('assets/items/rekam.png')} alt="" className="w-6 h-6 object-contain" />
                     <span>Ajak anak menceritakan kembali pesan ini secara lisan!</span>
                   </div>
                   <button

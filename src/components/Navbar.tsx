@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { BookOpen, GraduationCap, Home, Info, LogOut, Menu, ShieldCheck, User } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { BrandLogo } from './BrandLogo';
+import { assetUrl } from '../utils/assets';
 
 const NAV_ITEMS = [
   { to: '/home', label: 'Home', icon: Home },
@@ -176,7 +177,7 @@ export const Navbar: React.FC = () => {
             ) : (
               <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#FFD66B] to-[#F5A7CE] border-2 border-white flex items-center justify-center overflow-hidden">
                 <img
-                  src="/assets/items/bahagia.png"
+                  src={assetUrl('assets/items/bahagia.png')}
                   alt=""
                   aria-hidden="true"
                   className="w-7 h-7 object-contain"

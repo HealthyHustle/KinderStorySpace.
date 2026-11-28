@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { AppLayout } from '../components/AppLayout';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import type { ModuleProgressItem, PGPAUDModule } from '../types';
 
 export const ModulesPage: React.FC = () => {
@@ -160,7 +161,7 @@ export const ModulesPage: React.FC = () => {
                           className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 p-1.5"
                           style={{ backgroundColor: `${mod.colorAccent}38` }}
                         >
-                          <img src={mod.iconAsset} alt="" className="w-9 h-9 object-contain" />
+                          <img src={assetUrl(mod.iconAsset)} alt="" className="w-9 h-9 object-contain" />
                         </div>
                         <div>
                           <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#227CB0]">

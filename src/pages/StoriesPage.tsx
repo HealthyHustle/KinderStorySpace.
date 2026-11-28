@@ -4,6 +4,7 @@ import { BookOpen, Clock, Filter, Search, Sparkles, Star } from 'lucide-react';
 import { AppLayout } from '../components/AppLayout';
 import { NativeDialog } from '../components/NativeDialog';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import type { AIStorytellerResponse, Story } from '../types';
 
 const CATEGORIES = [
@@ -266,7 +267,7 @@ export const StoriesPage: React.FC = () => {
           <div className="kss-shell p-8 text-center text-[#B3263B] font-bold">{error}</div>
         ) : filteredStories.length === 0 ? (
           <div className="kss-shell p-10 text-center space-y-3">
-            <img src="/assets/items/belum-tau.png" alt="" className="w-20 h-20 mx-auto object-contain" />
+            <img src={assetUrl('assets/items/belum-tau.png')} alt="" className="w-20 h-20 mx-auto object-contain" />
             <h2 className="font-display text-2xl font-bold text-[#20233A] m-0">Cerita tidak ditemukan</h2>
             <p className="text-sm text-[#56607E]">Coba ubah kata kunci atau reset filter kategori dan usia.</p>
             <button
@@ -288,7 +289,7 @@ export const StoriesPage: React.FC = () => {
               <article key={story.id} className="kss-card overflow-hidden flex flex-col">
                 <div className="relative aspect-[4/3] bg-[#EAF8FF] overflow-hidden">
                   <img
-                    src={story.coverImage}
+                    src={assetUrl(story.coverImage)}
                     alt={`Sampul buku cerita ${story.title}`}
                     loading={idx < 4 ? undefined : 'lazy'}
                     fetchPriority={idx === 0 ? 'high' : undefined}

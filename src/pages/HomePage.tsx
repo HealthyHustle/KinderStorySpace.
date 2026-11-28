@@ -15,6 +15,7 @@ import {
 import { AppLayout } from '../components/AppLayout';
 import { BrandLogo } from '../components/BrandLogo';
 import { api } from '../services/api';
+import { assetUrl } from '../utils/assets';
 import { isSpeechSupported, speakStoryText, stopSpeaking } from '../utils/speech';
 import type { AIStorytellerResponse, Story } from '../types';
 
@@ -151,7 +152,7 @@ export const HomePage: React.FC = () => {
                 }}
               >
                 <img
-                  src="/assets/hero/hero-storybook.svg"
+                  src={assetUrl('assets/hero/hero-storybook.svg')}
                   alt="Buku cerita 3D terbuka dengan anak-anak membaca, awan, dan bintang"
                   fetchPriority="high"
                   width={800}
@@ -161,22 +162,22 @@ export const HomePage: React.FC = () => {
 
                 {/* Proportional floating `aset item` badges around the hero canvas */}
                 <img
-                  src="/assets/items/pergi-lagi.png"
+                  src={assetUrl('assets/items/pergi-lagi.png')}
                   alt="Dekorasi perahu cerita"
                   className="w-16 sm:w-20 h-16 sm:h-20 object-contain absolute -top-5 -left-3 sm:-left-5 drop-shadow-lg animate-float-slow"
                 />
                 <img
-                  src="/assets/items/mainan.png"
+                  src={assetUrl('assets/items/mainan.png')}
                   alt="Dekorasi kotak mainan edukatif"
                   className="w-16 sm:w-20 h-16 sm:h-20 object-contain absolute -bottom-5 -right-2 sm:-right-4 drop-shadow-lg animate-float-reverse"
                 />
                 <img
-                  src="/assets/items/dengarkan.png"
+                  src={assetUrl('assets/items/dengarkan.png')}
                   alt="Dekorasi headphone audio cerita"
                   className="w-12 sm:w-14 h-12 sm:h-14 object-contain absolute top-4 -right-3 drop-shadow-md animate-float-reverse"
                 />
                 <img
-                  src="/assets/items/rantang.png"
+                  src={assetUrl('assets/items/rantang.png')}
                   alt="Dekorasi rantang budaya"
                   className="w-12 sm:w-14 h-12 sm:h-14 object-contain absolute bottom-5 -left-3 drop-shadow-md animate-float-slow"
                 />
@@ -212,7 +213,7 @@ export const HomePage: React.FC = () => {
               <div className="lg:col-span-6 space-y-3">
                 <div className="relative rounded-3xl overflow-hidden border-4 border-[#EAF8FF] shadow-lg bg-[#EAF8FF] aspect-[4/3]">
                   <img
-                    src={currentPreviewPage?.imageUrl || '/assets/malin-kundang/halaman-1.png'}
+                    src={assetUrl(currentPreviewPage?.imageUrl || 'assets/malin-kundang/halaman-1.png')}
                     alt={`Ilustrasi Malin Kundang: ${currentPreviewPage?.titleId || 'Sampul Cerita'}`}
                     className="w-full h-full object-cover transition duration-300"
                   />
@@ -243,7 +244,7 @@ export const HomePage: React.FC = () => {
                             : 'border-[#DCEFFF] opacity-75 hover:opacity-100'
                         }`}
                       >
-                        <img src={p.imageUrl} alt="" loading="lazy" className="w-full h-full object-cover" />
+                        <img src={assetUrl(p.imageUrl)} alt="" loading="lazy" className="w-full h-full object-cover" />
                       </button>
                     ))}
                   </div>
@@ -322,7 +323,7 @@ export const HomePage: React.FC = () => {
                         onClick={handleToggleVoice}
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white hover:bg-[#FFF5D4] border-2 border-[#B8E8FF] text-xs font-bold text-[#20233A] cursor-pointer transition"
                       >
-                        <img src="/assets/items/dengarkan.png" alt="" aria-hidden="true" className="w-5 h-5 object-contain" />
+                        <img src={assetUrl('assets/items/dengarkan.png')} alt="" aria-hidden="true" className="w-5 h-5 object-contain" />
                         {isSpeaking ? (
                           <>
                             <Square className="w-3.5 h-3.5 fill-current text-[#D93045]" aria-hidden="true" />
@@ -430,22 +431,22 @@ export const HomePage: React.FC = () => {
 
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
               <div className="rounded-3xl bg-[#EAF8FF] p-4 flex flex-col items-center text-center border-2 border-white shadow-sm">
-                <img src="/assets/items/gambar.png" alt="Ilustrasi menggambar krayon" loading="lazy" className="w-20 h-20 object-contain mb-2" />
+                <img src={assetUrl('assets/items/gambar.png')} alt="Ilustrasi menggambar krayon" loading="lazy" className="w-20 h-20 object-contain mb-2" />
                 <span className="font-display font-bold text-sm text-[#20233A]">Kreativitas Anak</span>
                 <span className="text-xs text-[#56607E]">Aktivitas menggambar &amp; refleksi</span>
               </div>
               <div className="rounded-3xl bg-[#FFF6FA] p-4 flex flex-col items-center text-center border-2 border-white shadow-sm">
-                <img src="/assets/items/rekam.png" alt="Ilustrasi mikrofon storytelling" loading="lazy" className="w-20 h-20 object-contain mb-2" />
+                <img src={assetUrl('assets/items/rekam.png')} alt="Ilustrasi mikrofon storytelling" loading="lazy" className="w-20 h-20 object-contain mb-2" />
                 <span className="font-display font-bold text-sm text-[#20233A]">Storytelling Aktif</span>
                 <span className="text-xs text-[#56607E]">Latih kosakata &amp; ekspresi</span>
               </div>
               <div className="rounded-3xl bg-[#FFFBEA] p-4 flex flex-col items-center text-center border-2 border-white shadow-sm">
-                <img src="/assets/items/ikat-kepala.png" alt="Ilustrasi budaya Nusantara" loading="lazy" className="w-20 h-20 object-contain mb-2" />
+                <img src={assetUrl('assets/items/ikat-kepala.png')} alt="Ilustrasi budaya Nusantara" loading="lazy" className="w-20 h-20 object-contain mb-2" />
                 <span className="font-display font-bold text-sm text-[#20233A]">Budaya Nusantara</span>
                 <span className="text-xs text-[#56607E]">Nilai moral lokal ramah anak</span>
               </div>
               <div className="rounded-3xl bg-[#F4F0FF] p-4 flex flex-col items-center text-center border-2 border-white shadow-sm">
-                <img src="/assets/items/bahagia.png" alt="Ilustrasi anak bahagia" loading="lazy" className="w-20 h-20 object-contain mb-2" />
+                <img src={assetUrl('assets/items/bahagia.png')} alt="Ilustrasi anak bahagia" loading="lazy" className="w-20 h-20 object-contain mb-2" />
                 <span className="font-display font-bold text-sm text-[#20233A]">Ramah Emosi</span>
                 <span className="text-xs text-[#56607E]">Tanpa adegan menakutkan</span>
               </div>
@@ -468,7 +469,7 @@ export const HomePage: React.FC = () => {
             <Link to="/stories" className="kss-card p-7 no-underline group flex flex-col justify-between">
               <div>
                 <div className="w-20 h-20 rounded-3xl bg-[#EAF8FF] flex items-center justify-center mb-5 group-hover:scale-105 transition">
-                  <img src="/assets/items/mainan.png" alt="" loading="lazy" className="w-16 h-16 object-contain" />
+                  <img src={assetUrl('assets/items/mainan.png')} alt="" loading="lazy" className="w-16 h-16 object-contain" />
                 </div>
                 <span className="inline-block px-3 py-1 rounded-full bg-[#D8F2FF] text-[#176898] font-display font-bold text-xs mb-2">
                   01 • LITERASI ANAK
@@ -487,7 +488,7 @@ export const HomePage: React.FC = () => {
             <Link to="/stories/malin-kundang" className="kss-card p-7 no-underline group flex flex-col justify-between">
               <div>
                 <div className="w-20 h-20 rounded-3xl bg-[#FFF2F8] flex items-center justify-center mb-5 group-hover:scale-105 transition">
-                  <img src="/assets/items/dengarkan.png" alt="" loading="lazy" className="w-15 h-15 object-contain" />
+                  <img src={assetUrl('assets/items/dengarkan.png')} alt="" loading="lazy" className="w-15 h-15 object-contain" />
                 </div>
                 <span className="inline-block px-3 py-1 rounded-full bg-[#FCE1EE] text-[#9E2E64] font-display font-bold text-xs mb-2">
                   02 • BILINGUAL &amp; AUDIO
@@ -506,7 +507,7 @@ export const HomePage: React.FC = () => {
             <Link to="/modules" className="kss-card p-7 no-underline group flex flex-col justify-between">
               <div>
                 <div className="w-20 h-20 rounded-3xl bg-[#F2EDFF] flex items-center justify-center mb-5 group-hover:scale-105 transition">
-                  <img src="/assets/items/gambar.png" alt="" loading="lazy" className="w-16 h-16 object-contain" />
+                  <img src={assetUrl('assets/items/gambar.png')} alt="" loading="lazy" className="w-16 h-16 object-contain" />
                 </div>
                 <span className="inline-block px-3 py-1 rounded-full bg-[#E5DCFF] text-[#55389C] font-display font-bold text-xs mb-2">
                   03 • PEDAGOGI PAUD

@@ -1,4 +1,5 @@
 import React from 'react';
+import { assetUrl } from '../utils/assets';
 
 interface BrandLogoProps {
   size?: 'sm' | 'md' | 'lg';
@@ -21,7 +22,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   return (
     <div className={`inline-flex flex-col items-start select-none ${className}`}>
       <img
-        src="/assets/logo/logo.png"
+        src={assetUrl('assets/logo/logo.png')}
         alt="Kinder Story Space"
         className={`${imgHeightClass} w-auto object-contain drop-shadow-sm transition-transform duration-200 hover:scale-105`}
         loading="eager"

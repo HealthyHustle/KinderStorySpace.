@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { BookOpen, Compass, GraduationCap, HeartHandshake, Sparkles, Target, Users } from 'lucide-react';
 import { AppLayout } from '../components/AppLayout';
+import { assetUrl } from '../utils/assets';
 
 const MISSIONS = [
   'Menyediakan cerita anak yang edukatif, dwibahasa, dan ramah psikologis usia dini.',
@@ -14,25 +15,25 @@ const TARGET_USERS = [
   {
     title: 'Mahasiswa PGPAUD',
     desc: 'Mempelajari teori PAUD, merancang media cerita, berlatih kuis evaluasi, dan menyusun ide microteaching.',
-    icon: '/assets/items/tas.png',
+    icon: 'assets/items/tas.png',
     bg: '#EAF8FF',
   },
   {
     title: 'Guru PAUD',
     desc: 'Mengakses 10 buku cerita interaktif dwibahasa, narasi audio, dan inspirasi ragam main setelah membaca.',
-    icon: '/assets/items/dengarkan.png',
+    icon: 'assets/items/dengarkan.png',
     bg: '#FFF3F9',
   },
   {
     title: 'Dosen PGPAUD',
     desc: 'Memanfaatkan modul digital dan contoh media storytelling sebagai bahan pengayaan perkuliahan berbasis teknologi.',
-    icon: '/assets/items/gambar.png',
+    icon: 'assets/items/gambar.png',
     bg: '#F4F0FF',
   },
   {
     title: 'Orang Tua',
     desc: 'Membangun kebiasaan membaca bersama anak di rumah dengan cerita bermoral tanpa adegan menakutkan.',
-    icon: '/assets/items/bahagia.png',
+    icon: 'assets/items/bahagia.png',
     bg: '#FFF9E2',
   },
 ];
@@ -74,7 +75,7 @@ export const AboutPage: React.FC = () => {
 
           <div className="lg:col-span-6">
             <img
-              src="/assets/hero/about-learning.svg"
+              src={assetUrl('assets/hero/about-learning.svg')}
               alt="Ilustrasi guru PAUD membacakan buku cerita bersama anak-anak di kelas ceria"
               fetchPriority="high"
               className="w-full h-auto rounded-3xl border-4 border-white shadow-lg"
@@ -167,7 +168,7 @@ export const AboutPage: React.FC = () => {
                   className="w-20 h-20 rounded-3xl mx-auto flex items-center justify-center"
                   style={{ backgroundColor: item.bg }}
                 >
-                  <img src={item.icon} alt="" loading="lazy" className="w-15 h-15 object-contain" />
+                  <img src={assetUrl(item.icon)} alt="" loading="lazy" className="w-15 h-15 object-contain" />
                 </div>
                 <h3 className="font-display text-xl font-bold text-[#20233A] m-0">{item.title}</h3>
                 <p className="text-xs sm:text-sm text-[#54607E] leading-relaxed m-0">{item.desc}</p>
